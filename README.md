@@ -1,5 +1,13 @@
 # 🚀 LaunchpadPlus
 
+## Latest versions can be found here:
+| App | Description |
+| --- | --- |
+| [Launchpad Plus](https://selena-chease.github.io/Launchpad-Plus/) | A modern macOS application launcher with liquid glass design |
+| [Finder Plus](https://selena-chease.github.io/Finder-Plus/) | A file manager with tabs, panes and disk cleanup |
+| [AirPlay Plus](https://selena-chease.github.io/AirPlay-Plus/) | Streams almost any video to your Apple TV |
+| [Clipboard Plus](https://selena-chease.github.io/Clipboard-Plus/) | A clipboard history with search, boards and sync |
+
 [![Build](https://github.com/kristof12345/Launchpad/actions/workflows/build.yml/badge.svg)](https://github.com/kristof12345/Launchpad/actions/workflows/build.yml)
 [![macOS](https://img.shields.io/badge/macOS-15.6+-blue.svg)](https://www.apple.com/macos/)
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange.svg)](https://swift.org)
